@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nunkkotpyo//KO
+BEGIN:VEVENT
+UID:gondola-0109@nunkkotpyo
+DTSTAMP:20261230T091227Z
+DTSTART:20261227T080000Z
+DTEND:20261227T081000Z
+SUMMARY:덕유산 곤돌라 표 열림 (1월 9일 토요일에 탈 표)
+DESCRIPTION:예약하는 곳: https://www.mdysresort.com/gondora/res_gon1.asp
+URL:https://www.mdysresort.com/gondora/res_gon1.asp
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:덕유산 곤돌라 표 열림 (1월 9일 토요일에 탈 표)
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:덕유산 곤돌라 표 열림 (1월 9일 토요일에 탈 표)
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

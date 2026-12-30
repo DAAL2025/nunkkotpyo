@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nunkkotpyo.netlify.app/sitemap.xml
